@@ -4,6 +4,8 @@
 
 Cao Jun, Shah Pooja Zenit, Zhang Yitong and Zhou Guanxu
 
+[Final technical brief · Evidence-based evaluation](evidence-based-evaluation.md) · [AI Use Statement](AI_USE_STATEMENT.md)
+
 An inventory planner for store S001 needs to decide which products to replenish and which unusual sales patterns warrant investigation. F.I.X. turns daily stock and sales records for 20 products into a lead-time demand forecast, an exception queue and a saved human decision. The bilingual dashboard also offers a Monthly comparison and a separately scheduled inventory simulation.
 
 **Demo readiness, 28 November 2026.** The local SQLite workflow passed an end-to-end check on application revision `9c0d3f6` with a public API, a separate worker and a private model service. The recommended demonstration uses this local stack. Railway/PostgreSQL acceptance remains partial.

@@ -1,0 +1,15 @@
+PowerShell command: node node_modules/vite/bin/vite.js build (VITE_BASE_PATH=/FIX_dashboard/)
+b1f4b0a2144aefdba8bf44740d1ddf00c811737c
+v24.22.3
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 57 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                       0.55 kB │ gzip:   0.33 kB
+dist/assets/bootstrap-C8-LgudV.css   54.62 kB │ gzip:  11.82 kB
+dist/assets/index-BKdtXOrK.js         2.90 kB │ gzip:   1.48 kB
+dist/assets/bootstrap-YxBNDi_y.js   428.22 kB │ gzip: 132.38 kB
+
+✓ built in 870ms
+Exit code: 0

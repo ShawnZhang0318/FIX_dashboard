@@ -1,0 +1,51 @@
+PowerShell command: .\.venv\Scripts\python.exe -m pytest local_backend/tests integration/tests -v -rs
+b1f4b0a2144aefdba8bf44740d1ddf00c811737c
+============================= test session starts =============================
+platform win32 -- Python 3.11.5, pytest-8.4.1, pluggy-1.7.0 -- .venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: <repository root>
+plugins: anyio-4.15.1
+collecting ... collected 31 items
+
+local_backend/tests/test_automatic_inventory.py::test_concurrent_close_caps_sales_and_posts_stock_once PASSED [  3%]
+local_backend/tests/test_automatic_inventory.py::test_partial_failure_leaves_no_movements PASSED [  6%]
+local_backend/tests/test_automatic_inventory.py::test_historical_import_during_forecast_requires_fresh_inputs PASSED [  9%]
+local_backend/tests/test_flow.py::test_postgresql_persists_normalized_workflow_fields SKIPPED [ 12%]
+local_backend/tests/test_flow.py::test_atomic_ingestion_duplicate_rollback_and_historical_current_view PASSED [ 16%]
+local_backend/tests/test_flow.py::test_automatic_inventory_schedule_and_recovery PASSED [ 19%]
+local_backend/tests/test_flow.py::test_failed_settlement_retries_same_day_and_preserves_import PASSED [ 22%]
+local_backend/tests/test_flow.py::test_existing_open_scan_day_is_settled_once_on_upgrade PASSED [ 25%]
+local_backend/tests/test_flow.py::test_new_daily_observations_update_date_sales_and_stock_without_changing_frozen_run PASSED [ 29%]
+local_backend/tests/test_flow.py::test_coverage_and_model_cutoff PASSED  [ 32%]
+local_backend/tests/test_flow.py::test_durable_claim_freeze_and_normal_results PASSED [ 35%]
+local_backend/tests/test_flow.py::test_review_persisted_once_without_stock_change[approve-None-approved] PASSED [ 38%]
+local_backend/tests/test_flow.py::test_review_persisted_once_without_stock_change[modify-17-modified] PASSED [ 41%]
+local_backend/tests/test_flow.py::test_review_persisted_once_without_stock_change[reject-0-rejected] PASSED [ 45%]
+local_backend/tests/test_flow.py::test_model_failure_preserves_partial_and_blocks_review[1-False-0] PASSED [ 48%]
+local_backend/tests/test_flow.py::test_model_failure_preserves_partial_and_blocks_review[3-True-2] PASSED [ 51%]
+local_backend/tests/test_flow.py::test_log_pagination_export_stable_and_correlated PASSED [ 54%]
+local_backend/tests/test_flow.py::test_zero_daily_selection_is_success_without_model_call PASSED [ 58%]
+local_backend/tests/test_flow.py::test_monthly_saves_full_scan_without_forecast_calls PASSED [ 61%]
+local_backend/tests/test_flow.py::test_worker_anomaly_rule_and_required_review_note[150-reorder_and_anomaly-approve] PASSED [ 64%]
+local_backend/tests/test_flow.py::test_worker_anomaly_rule_and_required_review_note[500-anomaly-resolve] PASSED [ 67%]
+local_backend/tests/test_inventory_forecast.py::test_complete_history_uses_previous_cutoff_and_converts_horizon PASSED [ 70%]
+local_backend/tests/test_inventory_forecast.py::test_gap_uses_observed_historical_sales_and_complete_windows_only PASSED [ 74%]
+integration/tests/test_worker_ai.py::test_worker_transport_excludes_benchmark_stock_and_future_and_correlates_headers PASSED [ 77%]
+integration/tests/test_worker_ai.py::test_rejects_wrong_identity_horizon_version_and_invalid_quantiles[changed0] PASSED [ 80%]
+integration/tests/test_worker_ai.py::test_rejects_wrong_identity_horizon_version_and_invalid_quantiles[changed1] PASSED [ 83%]
+integration/tests/test_worker_ai.py::test_rejects_wrong_identity_horizon_version_and_invalid_quantiles[changed2] PASSED [ 87%]
+integration/tests/test_worker_ai.py::test_rejects_wrong_identity_horizon_version_and_invalid_quantiles[changed3] PASSED [ 90%]
+integration/tests/test_worker_ai.py::test_rejects_wrong_identity_horizon_version_and_invalid_quantiles[changed4] PASSED [ 93%]
+integration/tests/test_worker_ai.py::test_rejects_wrong_identity_horizon_version_and_invalid_quantiles[changed5] PASSED [ 96%]
+integration/tests/test_worker_ai.py::test_no_retry_no_fallback_and_no_in_sample_demo PASSED [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:51
+  .venv\Lib\site-packages\starlette\testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] local_backend\tests\test_flow.py:74: requires a dedicated PostgreSQL test database
+================== 30 passed, 1 skipped, 1 warning in 28.77s ==================
+Exit code: 0

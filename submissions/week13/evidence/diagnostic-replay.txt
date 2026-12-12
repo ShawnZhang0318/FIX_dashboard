@@ -1,0 +1,44 @@
+PowerShell command: .\.venv\Scripts\python.exe -m ai.scripts.replay_diagnostics --mode <daily|monthly> --from 2023-09-01 --to 2024-01-01
+b1f4b0a2144aefdba8bf44740d1ddf00c811737c
+Counts aggregate the paired raw NDJSON files. A flagged SKU-day is counted once across signals.
+{
+  "mode": "daily",
+  "cutoffs": 123,
+  "first": "2023-09-01",
+  "last": "2024-01-01",
+  "policy_version": "s001-diagnostics-v1",
+  "distinct_flagged_products": 20,
+  "sku_days_with_any_flag": 332,
+  "checks": {
+    "high_sales": {
+      "normal": 2128,
+      "anomaly": 332
+    },
+    "persistent_zero_stock": {
+      "normal": 2460
+    }
+  }
+}
+{
+  "mode": "monthly",
+  "cutoffs": 123,
+  "first": "2023-09-01",
+  "last": "2024-01-01",
+  "policy_version": "s001-diagnostics-v1",
+  "distinct_flagged_products": 19,
+  "sku_days_with_any_flag": 299,
+  "checks": {
+    "persistent_high_sales": {
+      "normal": 2274,
+      "anomaly": 186
+    },
+    "persistent_low_sales": {
+      "normal": 2347,
+      "anomaly": 113
+    },
+    "long_stockout": {
+      "normal": 2460
+    }
+  }
+}
+Both replay commands exited 0.

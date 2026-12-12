@@ -1,0 +1,29 @@
+PowerShell command: .\.venv\Scripts\python.exe -m pytest ai/tests ai/integration_tests integration/tests local_backend/tests scripts/tests -q -rs -s
+b1f4b0a2144aefdba8bf44740d1ddf00c811737c
+Python 3.11.5
+....................
+Real model response:
+{
+  "store_id": "S001",
+  "product_id": "P0001",
+  "as_of_date": "2023-11-15",
+  "horizon_days": 3,
+  "forecast_mode": "quantile",
+  "predicted_demand_p50": 424.03519375145015,
+  "predicted_demand_p90": 648.0340855078196,
+  "model_version": "s001-global-q-v1",
+  "feature_schema_version": "features-v1",
+  "input_reference": "S001/P0001/2023-11-15"
+}
+Model load: 12.303s; prediction: 0.023s
+............s.....................
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:51
+  .venv\Lib\site-packages\starlette\testclient.py:51: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = Callable[[], AbstractContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+SKIPPED [1] local_backend\tests\test_flow.py:74: requires a dedicated PostgreSQL test database
+53 passed, 1 skipped, 1 warning in 43.92s
+Exit code: 0

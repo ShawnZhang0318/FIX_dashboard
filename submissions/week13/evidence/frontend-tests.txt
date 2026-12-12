@@ -1,0 +1,55 @@
+PowerShell command: node --test frontend/tests/*.test.js
+b1f4b0a2144aefdba8bf44740d1ddf00c811737c
+v24.22.3
+✔ backend log requests encode correlation filters and preserve full server detail (211.4905ms)
+✔ history pages keep one snapshot, stable ordering and complete counts (4.8459ms)
+✔ malformed and misassociated backend logs fail at the boundary (1.9125ms)
+✔ full export requests the server snapshot without a page limit (6.2078ms)
+✔ unavailable or unauthorized backend logs never fall back to browser data (5.4235ms)
+✔ query cancellation reaches the log transport and emits only diagnostic metadata (6.2191ms)
+✔ inventory reads sales and stock from the selected date rather than current inventory (29.461ms)
+✔ manual entries require observed values, preserve genuine zero, and never copy old sales (72.9269ms)
+✔ manual batch uses the shared POST contract and uncertain reconciliation requires every exact payload hash (111.6097ms)
+✔ W04 numeric resource IDs are adapted without changing numerical prediction values (24.3632ms)
+✔ analysis requires asynchronous acceptance and canonical run/job state pairs (10.3085ms)
+✔ snapshot upload preserves signed benchmark and raw fields, strips derived/model fields, rejects invalid batches before HTTP (5.6755ms)
+✔ atomic receipt, duplicates and invalid snapshot requests cannot become partial success or an automatic retry (3.9853ms)
+✔ store/date filters reach the public API and mismatched snapshot, inventory and exception identities fail (10.7975ms)
+✔ complete normal, combined and anomaly cases stay distinct; combined approval requires a note (2.3343ms)
+✔ review transmission uses server quantity for approve, zero for reject, null for resolve and explicit quantity only for modify (4.6484ms)
+✔ missing predictions/provenance and inconsistent result counts fail, while failed empty output remains failed (2.2675ms)
+✔ old saved demo runs keep their original case classification and review records (1.0453ms)
+✔ real HTTP transport follows snapshot → public API → run/status/results → review without private service calls (207.5735ms)
+✔ automatic inventory schedule is a store-scoped read and preserves blocked state (189.9339ms)
+✔ live adapter preserves prefix, encodes identities and strips mock-only inputs (10.054ms)
+✔ HTTP conflict and validation details survive; failed writes never auto-retry (3.5562ms)
+✔ wrong proxy response and incompatible list envelopes fail explicitly (2.0504ms)
+✔ timeout and caller cancellation reach the transport (26.6659ms)
+✔ workflow logs retain correlation, deduplicate observed states, and exclude review content (50.7069ms)
+✔ log retention, sanitization, clear, and unavailable storage do not affect saved tasks (13.2651ms)
+✔ live boundary rejects missing nested result and reports correlated, redacted contract failure (90.2925ms)
+✔ corrupted log records recover without breaking task reads or persistence (1.8905ms)
+✔ DTO checks reject cross-run data, unsafe nested types, numeric strings and inconsistent quantiles (4.8224ms)
+✔ ambiguous write outcomes are marked and never automatically resubmitted (15.6701ms)
+✔ request headers remain compatible by default; navigation can cancel live reads (2.7754ms)
+✔ durable asynchronous run restores after adapter reload and keeps normal outputs (46.2071ms)
+✔ review persists, rejects repeats, and never changes inventory (15.3684ms)
+✔ failed run exposes partial results and blocks review; empty run is successful (1.4845ms)
+✔ reject invalid requests, missing resources, and malformed storage (1.5337ms)
+✔ exception association isolates runs and anomaly resolution requires a note (2.378ms)
+✔ store chart totals leave partial days and absent dates unknown, preserving genuine zero sales (48.603ms)
+✔ date windows are calendar-based across leap days and year boundaries (0.7314ms)
+✔ zero or absent baselines do not produce misleading growth percentages (0.5533ms)
+✔ monthly grouping counts each flagged product once and keeps overlapping and incomplete checks visible (1.2092ms)
+✔ system date follows the computer timezone rather than the UTC calendar date (738.2173ms)
+✔ a page kept open across local midnight advances to the next day (5.2943ms)
+✔ wake, focus, and clock changes refresh the date; unmounted pages stop listening (0.8762ms)
+ℹ tests 43
+ℹ suites 0
+ℹ pass 43
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1668.9505
+Exit code: 0
