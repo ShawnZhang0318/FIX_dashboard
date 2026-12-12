@@ -4,7 +4,7 @@
 
 Cao Jun, Shah Pooja Zenit, Zhang Yitong and Zhou Guanxu
 
-[Final Technical Brief and Postmortem](final-technical-brief.md) · [Evidence-based evaluation](evidence-based-evaluation.md) · [AI Use Statement](AI_USE_STATEMENT.md)
+[Final Technical Brief and Postmortem](final-technical-brief.md) · [AI Use Statement](AI_USE_STATEMENT.md)
 
 An inventory planner for store S001 needs to decide which products to replenish and which unusual sales patterns warrant investigation. F.I.X. turns daily stock and sales records for 20 products into a lead-time demand forecast, an exception queue and a saved human decision. The bilingual dashboard also offers a Monthly comparison and a separately scheduled inventory simulation.
 

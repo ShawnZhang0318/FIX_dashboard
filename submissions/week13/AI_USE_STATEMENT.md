@@ -1,9 +1,15 @@
 # AI Use Statement
 
-The [final technical brief](final-technical-brief.md) includes the disclosure for Sections 1–3.
+**Project F.I.X. · MAIE 6000C · Group 5**
 
-OpenAI Codex assisted with the evidence-based evaluation section. It inspected the architecture, source code, archived screenshots and model report. It ran local workflow and regression checks, replayed the diagnostic rules and a simulated scheduled close, calculated comparisons from the recorded metrics, and drafted the section and its evidence references.
+## Tool and scope
 
-The team’s existing Week 13 checkpoint records its earlier verification of the local Daily and Monthly workflows, the advisory review and the log export. The December rerun and its draft were prepared with Codex. Team review of those new results and any team edits or rejected suggestions have not been recorded at the time of drafting. [Team checkpoint](README.md) · [Evaluation and linked outputs](evidence-based-evaluation.md)
+We used OpenAI Codex to draft and merge the seven sections of the [final technical brief](final-technical-brief.md), inspect project history and implementation, run local tests and workflow checks, and compare reported figures with saved outputs. Codex also assisted with frontend integration, synthetic fixtures, tests and documentation during development. [Development disclosure](../../docs/frontend-api-contract.md#ai-use)
 
-OpenAI Codex drafted the Section 4 summary and Sections 5–7 using the milestone submissions, design decisions, Git history, current code and archived evaluation outputs. It checked the example calculations against the saved forecasts and metrics. The proposed follow-up tests and policy comparison are future work. No new application acceptance run was performed for these sections.
+## Team verification and editorial decisions
+
+At the Week 13 checkpoint, we verified the local workflow from source snapshots to saved forecasts and a retrievable approval. We checked that approval preserved stock, Monthly analysis produced diagnostics without forecast rows, and exported log IDs matched the paged results. The checkpoint recorded 53 passing Python tests, one PostgreSQL skip and 43 passing frontend tests. We kept hosted acceptance explicitly partial. [Checkpoint evidence](README.md#recorded-evidence)
+
+We revised the proposed workflow states, lead-time assumptions and project scope during design. During report review, we expanded the evaluation to cover system behavior, test outcomes and failure handling. We consolidated the findings in Section 4 and retained the original logs and screenshots as supporting evidence. [Design review](../../docs/w04-reference/submissions/week04/README.md#ai-use-statement) · [Final evaluation](final-technical-brief.md#4-evidence-based-evaluation)
+
+Codex ran the December replay and checked the draft against the recorded API responses, test summaries and archived forecast benchmarks. The team is responsible for reviewing the observed behavior, test outcomes and final wording before submission. [Workflow output](evidence/http-acceptance.txt) · [Settlement and restart](evidence/system-acceptance.txt) · [Python tests](evidence/python-tests.txt) · [Frontend tests](evidence/frontend-tests.txt) · [Forecast metrics](../../ai/reports/s001-global-q-v1/evaluation_report.json)
